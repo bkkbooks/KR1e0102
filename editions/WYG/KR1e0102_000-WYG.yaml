@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR1e0102/WYG/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 春秋毛氏傳
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:17:02.942230'
+  source:
+    repository: kanripo
+    path: KR1e0102/KR1e0102_000.txt
+hash: sha256:adbbd0f251b2597a6ed0aa6933a4495ddbb341f7365191ef794c2081211e25f5

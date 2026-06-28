@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR1e0102/krp/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 春秋毛氏傳
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:17:02.942230'
+  source:
+    repository: kanripo
+    path: KR1e0102/KR1e0102_000.txt
+hash: sha256:2ef20ddc6aef5bcad184f0904d77f2750977465ac8dc56ec5053d44ce5ac048d
